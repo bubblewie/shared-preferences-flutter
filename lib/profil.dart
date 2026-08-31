@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'login.dart'; 
+import 'cuaca.dart';
 
 class ProfilePage extends StatelessWidget {
   @override
@@ -29,7 +30,17 @@ class ProfilePage extends StatelessWidget {
               textAlign: TextAlign.center,
             ),
             SizedBox(height: 8),
-            ElevatedButton(onPressed: () {}, child: Text('Cek Cuaca')),
+            
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => TampilCuaca()),
+                );
+              }, 
+              child: Text('Cek Cuaca'),
+            ),
+            
             SizedBox(height: 8),
             ElevatedButton(
               onPressed: () {
